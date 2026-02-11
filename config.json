@@ -1,0 +1,19 @@
+{
+  "refreshInterval": 30,
+  "browserCommand": "open {url}",
+  "customCommands": {
+    "view": "gh pr view {number}",
+    "diff": "gh pr diff {number}",
+    "merge": "gh pr merge {number}"
+  },
+  "display": {
+    "minWidth": 60,
+    "minHeight": 1,
+    "maxTitleLength": {
+      "small": 20,
+      "medium": 40,
+      "large": 60
+    },
+    "tooltipDelay": 300
+  }
+}
